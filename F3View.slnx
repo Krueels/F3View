@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="F3View/F3View.vcxproj" Id="9ed9f26b-cdb8-4f08-b70f-bc99b988c493" />
+</Solution>
